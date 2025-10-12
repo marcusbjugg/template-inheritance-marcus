@@ -1,0 +1,15 @@
+strong {
+    text-decoration: underline;
+    color: grey;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+}
+
+body {
+    background-color: bisque;
+}
